@@ -3,7 +3,7 @@ Welcome to the meteo wiki!
 # Overview
 I use several sensors to collect meteo data ..
 
-# DS
+# DS18B20
 ...
 
 # DHT22
