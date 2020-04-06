@@ -6,7 +6,7 @@ I use several sensors to collect meteo data ..
 # DS
 ...
 
-#DHT22
+# DHT22
 ...
 
 # PMS5003
