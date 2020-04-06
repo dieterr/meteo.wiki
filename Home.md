@@ -13,3 +13,4 @@ I use several sensors to collect meteo data ..
 
 # Maybe interessting
 * [The Plantower PMS5003 and PMS7003 Air Quality Sensor experiment](http://aqicn.org/sensor/pms5003-7003/de/)
+* [Particle Distribution Dependent Inaccuracy of the Plantower PMS5003 low-cost PM-sensor](https://www.researchgate.net/publication/320555036_Particle_Distribution_Dependent_Inaccuracy_of_the_Plantower_PMS5003_low-cost_PM-sensor/figures?lo=1 )
